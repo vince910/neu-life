@@ -2370,7 +2370,23 @@ html.is-embed .hero {
 }
 
 html.is-embed .site-footer {
-  padding: 48px 0 42px;
+  padding: 28px 0 36px;
+}
+
+html.is-embed .footer-top .nav-brand,
+html.is-embed .footer-tagline,
+html.is-embed .footer-bottom {
+  display: none !important;
+}
+
+html.is-embed .footer-top {
+  justify-content: flex-end;
+  padding-bottom: 14px;
+  border-bottom: none;
+}
+
+html.is-embed .footer-disclaimer {
+  margin-top: 0;
 }
 
 .embed-toolbar {
