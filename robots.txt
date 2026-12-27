@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vince910.github.io/neu-life/sitemap.xml
